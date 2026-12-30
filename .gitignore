@@ -1,0 +1,11 @@
+.scripts/*
+dependencies/IntelligentBinPickingExample/*
+dependencies/python/*
+Lib/*
+slprj/*
+*.slxc
+*.mexw64
+tmp/*
+
+# Stray generateParam.mat; the canonical copy lives under dependencies/
+/generateParam.mat 

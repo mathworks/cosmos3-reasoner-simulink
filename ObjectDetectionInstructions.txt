@@ -1,0 +1,14 @@
+Overhead camera view, looking straight down, of a robot bin-picking workspace. A large purple
+rectangular tray (the bin) in the center holds colored plastic pipe fittings. Two raised
+mauve cabinet surfaces along the far LEFT and far RIGHT borders of the image, not below the
+tray, are the placement tables. The fittings come in a few colors and four shapes: cross,
+tee, straight, elbow.
+
+Perform 2D perception of every pipe fitting inside the central bin. Return exactly one JSON
+object with one key, "objects": an array with one element per fitting, each with exactly:
+  "center_2d": [x, y], the centroid of the whole visible shape (its balance point, not a
+      point on one limb, edge, or end),
+  "label": "<color> <shape>", using a color and shape named above.
+
+Exclude the robot, bin boundary, placement tables, and background. Coordinates are [x, y]
+integers normalized to 0-1000.

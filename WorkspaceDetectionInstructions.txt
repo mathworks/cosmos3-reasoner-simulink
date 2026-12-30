@@ -1,0 +1,10 @@
+Overhead camera view, looking straight down, of a robot bin-picking workspace. A large purple
+rectangular tray (the bin) in the center holds colored plastic pipe fittings. Two raised
+mauve cabinet surfaces along the far LEFT and far RIGHT borders of the image, not below the
+tray, are the placement tables.
+
+Locate the central bin and the placement tables. Return exactly one JSON object with:
+  "bin": [x_min, y_min, x_max, y_max],
+  "tables": an array of [x_min, y_min, x_max, y_max] boxes, one per placement table.
+
+Coordinates are [x, y] integers normalized to 0-1000, with x_max > x_min and y_max > y_min.
