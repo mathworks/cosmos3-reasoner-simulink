@@ -1,5 +1,8 @@
 # Intelligent Bin Picking in Simulink Using NVIDIA Cosmos 3
 
+[![View on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/185673-intelligent-bin-picking-in-simulink-using-nvidia-cosmos-3)
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/fileexchange/v1?id=185673)
+
 This project shows how to integrate the NVIDIA&reg; Cosmos&trade; 3 Reasoner, a vision-language reasoning model for Physical AI, into Simulink&reg; for intelligent robot bin picking, turning a natural-language task and an overhead camera image into a verified pick-and-place plan.
 
 <img src="images/VLM-and-Robotics-Tools.svg" alt="VLM Task Planning" width="800">
